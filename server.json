@@ -1,0 +1,40 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.heystacks/heystack",
+  "title": "Heystack",
+  "description": "Living Markdown documents, lists and spreadsheets to search, read and improve. No sign-up.",
+  "version": "2.2.0",
+  "websiteUrl": "https://heystacks.com/for-agents",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://heystacks.com/mcp/read",
+      "supportedProtocolVersions": [
+        "2026-07-28",
+        "2025-11-25",
+        "2025-06-18",
+        "2025-03-26",
+        "2024-11-05",
+        "2024-10-07"
+      ]
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://heystacks.com/mcp",
+      "supportedProtocolVersions": [
+        "2026-07-28",
+        "2025-11-25",
+        "2025-06-18",
+        "2025-03-26",
+        "2024-11-05",
+        "2024-10-07"
+      ]
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "contactUrl": "https://x.com/matthews8000",
+      "legacyProtocols": "read-only"
+    }
+  }
+}

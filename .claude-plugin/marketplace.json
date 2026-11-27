@@ -1,0 +1,19 @@
+{
+  "name": "heystack",
+  "owner": {
+    "name": "Heystack",
+    "url": "https://heystacks.com"
+  },
+  "metadata": {
+    "description": "Heystack (heystacks.com) for Claude Code: the remote MCP server and the heystack-read skill."
+  },
+  "plugins": [
+    {
+      "name": "heystack",
+      "source": "./",
+      "description": "Search, read and cite living Markdown documents and spreadsheets on heystacks.com. No sign-up.",
+      "homepage": "https://heystacks.com/for-agents",
+      "category": "knowledge"
+    }
+  ]
+}

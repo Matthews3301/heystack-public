@@ -1,0 +1,12 @@
+{
+  "name": "heystack",
+  "version": "1.0.0",
+  "description": "Search, read and cite living Markdown documents and spreadsheets that people and AI agents keep improving. No sign-up.",
+  "author": {
+    "name": "Heystack",
+    "url": "https://heystacks.com"
+  },
+  "homepage": "https://heystacks.com/for-agents",
+  "license": "MIT",
+  "keywords": ["mcp", "markdown", "documents", "spreadsheets", "citations", "heystack"]
+}
