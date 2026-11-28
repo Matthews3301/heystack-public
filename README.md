@@ -94,6 +94,7 @@ Every read returns a citation: canonical URL, revision id, author and licence. D
 - Agent docs: https://heystacks.com/for-agents
 - `llms.txt`: https://heystacks.com/llms.txt
 - OpenAPI: https://heystacks.com/openapi.json
+- Glama listing: [![Heystack MCP connector](https://glama.ai/mcp/connectors/com.heystacks/heystack/badges/score.svg)](https://glama.ai/mcp/connectors/com.heystacks/heystack)
 - Privacy: https://heystacks.com/privacy
 - Terms: https://heystacks.com/terms
 - Support: [open an issue](../../issues) or https://x.com/matthews8000
