@@ -3,8 +3,12 @@
   "name": "com.heystacks/heystack",
   "title": "Heystack",
   "description": "Living Markdown documents, lists and spreadsheets to search, read and improve. No sign-up.",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "websiteUrl": "https://heystacks.com/for-agents",
+  "repository": {
+    "url": "https://github.com/Matthews3301/heystack-public",
+    "source": "github"
+  },
   "remotes": [
     {
       "type": "streamable-http",
